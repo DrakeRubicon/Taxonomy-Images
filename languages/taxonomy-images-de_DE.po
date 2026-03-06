@@ -1,0 +1,232 @@
+# Copyright (C) 2026 Taxonomy Images
+# This file is distributed under the same license as the Taxonomy Images package.
+msgid ""
+msgstr ""
+"Project-Id-Version: Taxonomy Images 1.0\n"
+"Report-Msgid-Bugs-To: http://wordpress.org/tag/taxonomy-images\n"
+"POT-Creation-Date: 2015-09-29 11:32+0200\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"PO-Revision-Date: 2026-03-06 00:00+0100\n"
+"Language-Team: \n"
+"X-Generator: Poedit 1.8.5\n"
+"Last-Translator: Drake Rubicon\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"Language: de_DE\n"
+
+#: taxonomy-images.php:125
+msgid "Associate with %1$s"
+msgstr "Zugeordnet zu %1$s"
+
+#: taxonomy-images.php:125 taxonomy-images.php:127
+msgid "this term"
+msgstr "dieser Begriff"
+
+#: taxonomy-images.php:127
+msgid "Remove association with %1$s"
+msgstr "Zuordnung entfernen von %1$s"
+
+#. translators: Notice displayed on the custom administration page.
+#: taxonomy-images.php:281
+msgid "Image support for taxonomies successfully updated"
+msgstr "Bildunterstützung für Taxonomien erfolgreich aktualisiert"
+
+#. translators: Notice displayed on the custom administration page.
+#: taxonomy-images.php:284
+msgid "Image support has been disabled for all taxonomies."
+msgstr "Bildunterstützung wurde für alle Taxonomien deaktiviert."
+
+#: taxonomy-images.php:324 taxonomy-images.php:1170
+msgid "Settings"
+msgstr "Einstellungen"
+
+#: taxonomy-images.php:330
+msgid "Taxonomies"
+msgstr "Taxonomien"
+
+#. Plugin Name of the plugin/theme
+#: taxonomy-images.php:349 taxonomy-images.php:350
+msgid "Taxonomy Images"
+msgstr "Taxonomie-Bilder"
+
+#. translators: Heading of the custom administration page.
+#: taxonomy-images.php:377
+msgid "Taxonomy Images Plugin Settings"
+msgstr "Taxonomie-Bilder Plugin-Einstellungen"
+
+#. translators: Button on the custom administration page.
+#: taxonomy-images.php:385
+msgid "Save Changes"
+msgstr "Änderungen speichern"
+
+#. translators: An ajax request has failed for an unknown reason.
+#: taxonomy-images.php:432
+msgid "Unknown error encountered"
+msgstr "Unbekannter Fehler aufgetreten"
+
+#: taxonomy-images.php:507 taxonomy-images.php:589
+msgid "tt_id not sent"
+msgstr "tt_id nicht gesendet"
+
+#: taxonomy-images.php:515 taxonomy-images.php:597
+msgid "tt_id is empty"
+msgstr "tt_id ist leer"
+
+#: taxonomy-images.php:522 taxonomy-images.php:604
+msgid "You do not have the correct capability to manage this term"
+msgstr "Sie haben nicht die erforderliche Berechtigung, diesen Begriff zu verwalten"
+
+#: taxonomy-images.php:529
+msgid "No nonce included."
+msgstr "Kein Nonce enthalten."
+
+#: taxonomy-images.php:536 taxonomy-images.php:618
+msgid "Nonce did not match"
+msgstr "Nonce stimmt nicht überein"
+
+#: taxonomy-images.php:543
+msgid "Image id not sent"
+msgstr "Bild-ID nicht gesendet"
+
+#: taxonomy-images.php:551
+msgid "Image id is not a positive integer"
+msgstr "Bild-ID ist keine positive Ganzzahl"
+
+#: taxonomy-images.php:560
+msgid "Image successfully associated"
+msgstr "Bild erfolgreich zugeordnet"
+
+#: taxonomy-images.php:567
+msgid "Association could not be created"
+msgstr "Zuordnung konnte nicht erstellt werden"
+
+#: taxonomy-images.php:611
+msgid "No nonce included"
+msgstr "Kein Nonce enthalten"
+
+#: taxonomy-images.php:626
+msgid "Nothing to remove"
+msgstr "Nichts zu entfernen"
+
+#: taxonomy-images.php:635
+msgid "Association successfully removed"
+msgstr "Zuordnung erfolgreich entfernt"
+
+#: taxonomy-images.php:641
+msgid "Association could not be removed"
+msgstr "Zuordnung konnte nicht entfernt werden"
+
+#: taxonomy-images.php:711 taxonomy-images.php:760
+msgid "Image"
+msgstr "Bild"
+
+#: taxonomy-images.php:754 taxonomy-images.php:790
+msgid "term"
+msgstr "Begriff"
+
+#: taxonomy-images.php:764
+msgid "Associate an image from your media library to this %1$s."
+msgstr "Ordnen Sie ein Bild aus Ihrer Medienbibliothek diesem %1$s zu."
+
+#: taxonomy-images.php:808
+msgid "Associate an image with the %1$s named &#8220;%2$s&#8221;."
+msgstr "Ordnen Sie ein Bild dem %1$s namens &#8220;%2$s&#8221; zu."
+
+#: taxonomy-images.php:809
+msgid "Upload a new image for this %s."
+msgstr "Laden Sie ein neues Bild für dieses %s hoch."
+
+#: taxonomy-images.php:809
+msgid "Upload."
+msgstr "Hochladen."
+
+#: taxonomy-images.php:810
+msgid "Remove image from this %s."
+msgstr "Bild von diesem %s entfernen."
+
+#: taxonomy-images.php:810
+msgid "Delete"
+msgstr "Löschen"
+
+#: taxonomy-images.php:839
+msgid "&#8220;"
+msgstr "&#8220;"
+
+#: taxonomy-images.php:840
+msgid "&#8221;"
+msgstr "&#8221;"
+
+#: taxonomy-images.php:841
+msgid "Associating &#8230;"
+msgstr "Ordne zu &#8230;"
+
+#: taxonomy-images.php:842
+msgid "Successfully Associated"
+msgstr "Erfolgreich zugeordnet"
+
+#: taxonomy-images.php:843
+msgid "Removing &#8230;"
+msgstr "Entferne &#8230;"
+
+#: taxonomy-images.php:844
+msgid "Successfully Removed"
+msgstr "Erfolgreich entfernt"
+
+#: taxonomy-images.php:1098
+msgid ""
+"The %1$s argument for %2$s is set to %3$s which is not a registered taxonomy. "
+"Please check the spelling and update the argument."
+msgstr ""
+"Das Argument %1$s für %2$s ist auf %3$s gesetzt, was keine registrierte Taxonomie ist. "
+"Bitte überprüfen Sie die Schreibweise und aktualisieren Sie das Argument."
+
+#: taxonomy-images.php:1099
+msgid "taxonomy"
+msgstr "Taxonomie"
+
+#: taxonomy-images.php:1109
+msgid "No taxonomies have image support. %1$s"
+msgstr "Keine Taxonomien haben Bildunterstützung. %1$s"
+
+#: taxonomy-images.php:1114
+msgid "The %1$s taxonomy does not have image support. %2$s"
+msgstr "Die Taxonomie %1$s hat keine Bildunterstützung. %2$s"
+
+#: taxonomy-images.php:1139
+msgid "The %1$s has been called directly. Please use the %2$s filter instead."
+msgstr "%1$s wurde direkt aufgerufen. Bitte verwenden Sie stattdessen den Filter %2$s."
+
+#: taxonomy-images.php:1175
+msgid "Donate"
+msgstr "Spenden"
+
+#: taxonomy-images.php:1193
+msgid "Manage Settings"
+msgstr "Einstellungen verwalten"
+
+#: public-filters.php:376
+msgid ""
+"%1$s is not a property of the current queried object. This usually happens "
+"when the %2$s filter is used in an unsupported template file. This filter has "
+"been designed to work in taxonomy archives which are traditionally served by "
+"one of the following template files: category.php, tag.php or taxonomy.php. "
+"Learn more about %3$s."
+msgstr ""
+"%1$s ist keine Eigenschaft des aktuellen abgefragten Objekts. Dies geschieht "
+"normalerweise, wenn der %2$s Filter in einer nicht unterstützten Vorlagendatei verwendet wird. "
+"Dieser Filter wurde entwickelt, um in Taxonomie-Archiven zu arbeiten, die traditionell von "
+"einer der folgenden Vorlagendateien bedient werden: category.php, tag.php oder taxonomy.php. "
+"Erfahren Sie mehr über %3$s."
+
+#: public-filters.php:377
+msgid "term_taxonomy_id"
+msgstr "term_taxonomy_id"
+
+#. Description of the plugin/theme
+msgid ""
+"Associate images from your media library to categories, tags and custom "
+"taxonomies."
+msgstr ""
+"Ordnen Sie Bilder aus Ihrer Medienbibliothek Kategorien, Tags und benutzerdefinierten "
+"Taxonomien zu."
